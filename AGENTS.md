@@ -1,0 +1,2 @@
+# Coding agents
+Read docs/PROJECT_RULES.md before edits. Only owner-approved design changes. Never modify HBG5-26. Keep secrets out of client code. Use separate backend if needed. Preserve profiles across versions; test mobile touch, role restrictions, save/resume, speech fallback and deployment. Clearly distinguish prototype features from planned features.
